@@ -46,3 +46,4 @@ C:\Users\Admin\Projects\HeartbeatService\obj\Debug\net8.0\refint\HeartbeatServic
 C:\Users\Admin\Projects\HeartbeatService\obj\Debug\net8.0\HeartbeatService.pdb
 C:\Users\Admin\Projects\HeartbeatService\obj\Debug\net8.0\HeartbeatService.genruntimeconfig.cache
 C:\Users\Admin\Projects\HeartbeatService\obj\Debug\net8.0\ref\HeartbeatService.dll
+C:\Users\Admin\Projects\HeartbeatService\obj\Debug\net8.0\HeartbeatService.sourcelink.json

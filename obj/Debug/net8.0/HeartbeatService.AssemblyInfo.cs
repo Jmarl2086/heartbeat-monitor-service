@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HeartbeatService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23f9b410e38e3214ef9ab5a14342ecbf7d3bf8de")]
 [assembly: System.Reflection.AssemblyProductAttribute("HeartbeatService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HeartbeatService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
